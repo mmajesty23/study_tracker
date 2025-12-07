@@ -1,0 +1,18 @@
+{
+  "name": "be-studytracker",
+  "version": "1.0.0",
+  "description": "study-tracker-restapi",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --watch ./src/index.js"
+  },
+  "author": "majesty",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mysql2": "^3.15.3"
+  }
+}
